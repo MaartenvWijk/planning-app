@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Station-based Planning</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+  <body>
+    <div id="toolbar" class="toolbar collapsed">
+      <button id="toolbarToggle" aria-label="Toggle toolbar">☰</button>
+      <div class="toolbar-content">
+        <div class="toolbar-section">
+          <div class="toolbar-title">Actions</div>
+          <button id="btnOpenSuggestions">Suggestions</button>
+          <button id="btnOpenWorklog">Worklog</button>
+          <button id="btnToggleAdminToolbar">Admin</button>
+          <div id="themeToggle" class="theme-toggle" role="button" aria-label="Toggle light mode" aria-pressed="false" tabindex="0">
+            <span class="theme-label">Light</span>
+            <div class="theme-switch">
+              <input type="checkbox" aria-hidden="true" />
+              <div class="thumb"></div>
+            </div>
+          </div>
+        </div>
+        <div class="toolbar-section">
+          <div class="toolbar-title">Absent</div>
+          <div id="absentSlot" class="slot-cell slot-drop empty" style="cursor:pointer;">Tap to mark absent</div>
+          <div id="absentList" class="list compact"></div>
+        </div>
+      </div>
+    </div>
+    <div class="app-shell">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="title">Planning.xlsm -> Excel-like Web App</div>
+<!--      <span class="quote">"No valid plans for the future can be made by those who have no capacity for living now" - Alan Watts</span>-->
+      <div class="actions">
+        <div class="status" id="status">Saved</div>
+      </div>
+    </div>
+
+      <div class="tabs">
+        <div class="tab-date" id="currentDay"></div>
+        <div class="tab admin-tab" data-tab="admin" style="display:none;">Admin</div>
+      </div>
+
+    <div class="sheet-stage">
+      <div class="sheet">
+        <div class="sheet-face sheet-front">
+          <!-- PLANNING TAB -->
+          <div id="tab-planning">
+            <div class="planning-layout">
+              <div class="list" id="stationListPlanning" data-station-list></div>
+
+              <!--<table class="legend">
+                <tr><td class="g">&lt; 1 Week</td></tr>
+                <tr><td class="a">&gt; 1 Week</td></tr>
+                <tr><td class="r">&gt; 2 Weeks</td></tr>
+              </table>-->
+
+            </div>
+          </div>
+        </div>
+        <div class="sheet-face sheet-back">
+          <div class="sheet-back-header">
+            <div class="matrix-title">Skill matrix</div>
+            <div class="muted">Built from Worklog history</div>
+          </div>
+          <div id="matrixTable" class="matrix-table"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="adminBar" class="admin-bar hidden">
+    <div class="row mb10 admin-bar-controls">
+      <div class="title">Admin</div>
+      <div class="ml-auto">
+        <button id="btnHideAdminBar" type="button">Hide</button>
+      </div>
+    </div>
+    <div class="admin-grid">
+      <div class="box">
+        <div class="box-title">Shifts</div>
+          <div class="row mb10">
+            <input id="shiftLabel" class="inp w180" placeholder="Shift label e.g. 08:00" />
+            <button id="btnAddShift" type="button">Add shift</button>
+          </div>
+        <div class="list" id="shiftList"></div>
+      </div>
+
+      <div class="box">
+        <div class="box-title">People</div>
+        <div class="row mb10">
+          <input id="personInputAdmin" class="inp w180" placeholder="Add person name..." />
+          <button id="btnAddPersonAdmin" type="button">Add</button>
+        </div>
+        <div class="list" id="peopleListAdmin"></div>
+      </div>
+
+      <div class="box">
+        <div class="box-title">Groups</div>
+        <div class="row mb10">
+          <input id="groupInput" class="inp w180" placeholder="Group name e.g. Crew A" />
+          <button id="btnAddGroup" type="button">Add group</button>
+        </div>
+        <div class="list" id="groupList"></div>
+      </div>
+
+      <div class="box">
+        <div class="box-title">Admin</div>
+        <div class="row mb10">
+          <input id="adminNewPassword" class="inp w180" type="password" placeholder="New admin password" />
+          <button id="btnSetAdminPassword" type="button">Update password</button>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="box-title">Data management</div>
+        <div class="row mb10 admin-actions">
+          <div class="stack">
+            <div class="row">
+              <button id="btnBackupNow" type="button">Backup now</button>
+              <select id="backupSelect" class="inp w180"></select>
+              <button id="btnRestoreBackup" type="button">Restore selected</button>
+            </div>
+            <div class="row">
+              <button id="btnReset" type="button" class="danger">Reset</button>
+            </div>
+          </div>
+        </div>
+        <div class="note">Reset clears everything back to defaults.</div>
+      </div>
+    </div>
+  </div>
+  </div> <!-- app-shell -->
+
+  <div id="btnFlipSheet" class="switch-button" role="button" aria-label="Show skill matrix" aria-pressed="false" tabindex="0">
+    <div class="switch-outer">
+      <input type="checkbox" aria-hidden="true" />
+      <div class="button">
+        <div class="button-toggle"></div>
+        <div class="button-indicator"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=dev-cachebust"></script>
+</body>
+</html>

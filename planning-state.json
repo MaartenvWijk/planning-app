@@ -1,0 +1,1020 @@
+{
+  "weekStartISO": "2026-02-24",
+  "defaultWeekMode": "current",
+  "defaultWeekFixedISO": "2026-02-16",
+  "days": [
+    "Day"
+  ],
+  "shifts": [
+    {
+      "id": "shift-08:00",
+      "label": "08:00",
+      "time": "08:00"
+    },
+    {
+      "id": "shift-13:00",
+      "label": "13:00",
+      "time": "13:00"
+    }
+  ],
+  "stations": [
+    {
+      "id": "station-laser-etching",
+      "label": "Laser Etching",
+      "style": "#c530b1",
+      "matrixName": "Laser Etching",
+      "icon": "laser.png",
+      "shifts": [
+        "shift-08:00",
+        "shift-13:00"
+      ]
+    },
+    {
+      "id": "station-electro-etching",
+      "label": "Electro Etching",
+      "style": "#6e6e6e",
+      "matrixName": "Electro Etching",
+      "icon": "electroetch.png",
+      "shifts": [
+        "shift-08:00",
+        "shift-13:00"
+      ]
+    },
+    {
+      "id": "station-assembly-blue",
+      "label": "Assembly Blue",
+      "style": "#333ed7",
+      "matrixName": "Assembly Blue",
+      "icon": "assembly.png",
+      "shifts": [
+        "shift-08:00",
+        "shift-13:00"
+      ]
+    },
+    {
+      "id": "station-assembly-yellow",
+      "label": "Assembly Yellow",
+      "style": "#d7da2b",
+      "matrixName": "Assembly Yellow",
+      "icon": "assembly.png",
+      "shifts": [
+        "shift-08:00",
+        "shift-13:00"
+      ]
+    },
+    {
+      "id": "station-assembly-green",
+      "label": "Assembly Green",
+      "style": "#21c033",
+      "matrixName": "Assembly Green",
+      "icon": "assembly.png",
+      "shifts": [
+        "shift-08:00",
+        "shift-13:00"
+      ]
+    },
+    {
+      "id": "station-quality-control",
+      "label": "Quality Control",
+      "style": "#f49d25",
+      "matrixName": "Quality Control",
+      "icon": "qualitycontrol.png",
+      "shifts": [
+        "shift-08:00",
+        "shift-13:00"
+      ]
+    }
+  ],
+  "matrixStations": [
+    "Laser Etching",
+    "Electro Etching",
+    "Assembly Blue",
+    "Assembly Yellow",
+    "Assembly Green",
+    "Quality Control"
+  ],
+  "peopleAvatars": {
+    "Maarten": "Skull--Streamline-Ultimate.svg",
+    "Daniel": "Bread-Loaf--Streamline-Ultimate.svg",
+    "Jeffrey": "Car-4--Streamline-Ultimate.svg",
+    "Adrian": "Boxing-Head-Guard--Streamline-Ultimate.svg",
+    "Jose": "Award-Trophy-1--Streamline-Ultimate.svg",
+    "Nicolas": "Weather-Sun--Streamline-Ultimate.svg",
+    "Daniele": "Drugs-Cannabis--Streamline-Ultimate.svg"
+  },
+  "absentPeople": [],
+  "groups": [
+    {
+      "id": "group-laser-etching-u3gj",
+      "label": "Laser Etching",
+      "stationIds": [
+        "station-laser-etching"
+      ]
+    },
+    {
+      "id": "group-electro-etching-ucu9",
+      "label": "Electro Etching",
+      "stationIds": [
+        "station-electro-etching"
+      ]
+    },
+    {
+      "id": "group-assembly-t5ss",
+      "label": "Assembly",
+      "stationIds": [
+        "station-assembly-blue",
+        "station-assembly-yellow",
+        "station-assembly-green"
+      ]
+    },
+    {
+      "id": "group-quality-control-uikb",
+      "label": "Quality Control",
+      "stationIds": [
+        "station-quality-control"
+      ]
+    }
+  ],
+  "people": [
+    "------",
+    "Maarten",
+    "Adam",
+    "Daniel",
+    "Daniele",
+    "Jeffrey",
+    "Adrian",
+    "Jose",
+    "Nicolas"
+  ],
+  "peopleCaseMode": "none",
+  "enforceUniquePeople": true,
+  "assignments": [
+    [
+      [
+        [
+          "Nicolas",
+          "Adrian"
+        ]
+      ],
+      [
+        [
+          "Daniele"
+        ]
+      ]
+    ],
+    [
+      [
+        []
+      ],
+      [
+        []
+      ]
+    ],
+    [
+      [
+        []
+      ],
+      [
+        []
+      ]
+    ],
+    [
+      [
+        []
+      ],
+      [
+        []
+      ]
+    ],
+    [
+      [
+        []
+      ],
+      [
+        []
+      ]
+    ],
+    [
+      [
+        []
+      ],
+      [
+        [
+          "Maarten"
+        ]
+      ]
+    ]
+  ],
+  "workLog": [
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Jose"
+      ]
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-13:00",
+      "person": [
+        "Jeffrey"
+      ]
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-13:00",
+      "person": [
+        "Maarten"
+      ]
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Maarten"
+      ]
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Jeffrey"
+      ]
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Adam"
+      ]
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Jose"
+      ]
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Adrian"
+      ]
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Daniel"
+      ]
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Nicolas",
+        "Adrian"
+      ]
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-13:00",
+      "person": [
+        "Adam"
+      ]
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-13:00",
+      "person": [
+        "Daniele"
+      ]
+    },
+    {
+      "dateISO": "2026-02-22",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Daniel"
+      ]
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-13:00",
+      "person": [
+        "Maarten"
+      ]
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-21",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-19",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-23",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-24",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-13:00",
+      "person": [
+        "Maarten"
+      ]
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-08:00",
+      "person": [
+        "Daniele"
+      ]
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-laser-etching",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-electro-etching",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-assembly-blue",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-assembly-yellow",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-assembly-green",
+      "shiftId": "shift-13:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-08:00",
+      "person": []
+    },
+    {
+      "dateISO": "2026-02-20",
+      "stationId": "station-quality-control",
+      "shiftId": "shift-13:00",
+      "person": []
+    }
+  ],
+  "weekDrafts": {
+    "2026-02-21": [
+      [
+        [
+          [
+            "Jose"
+          ]
+        ],
+        [
+          [
+            "Jeffrey"
+          ]
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ]
+    ],
+    "2026-02-19": [
+      [
+        [
+          "------"
+        ],
+        [
+          "------"
+        ]
+      ],
+      [
+        [
+          "------"
+        ],
+        [
+          "------"
+        ]
+      ],
+      [
+        [
+          "------"
+        ],
+        [
+          "------"
+        ]
+      ],
+      [
+        [
+          "------"
+        ],
+        [
+          "------"
+        ]
+      ],
+      [
+        [
+          "------"
+        ],
+        [
+          "------"
+        ]
+      ],
+      [
+        [
+          "------"
+        ],
+        [
+          "------"
+        ]
+      ]
+    ],
+    "2026-02-22": [
+      [
+        [
+          [
+            "Daniel"
+          ]
+        ],
+        [
+          [
+            "Maarten"
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "Maarten"
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          [
+            "Jeffrey"
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          [
+            "Adam"
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          [
+            "Jose"
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          [
+            "Adrian"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    ],
+    "2026-02-23": [
+      [
+        [
+          [
+            "Daniel"
+          ]
+        ],
+        [
+          [
+            "Adam"
+          ]
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          [
+            "Maarten"
+          ]
+        ]
+      ]
+    ],
+    "2026-02-24": [
+      [
+        [
+          [
+            "Nicolas",
+            "Adrian"
+          ]
+        ],
+        [
+          [
+            "Daniele"
+          ]
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          [
+            "Maarten"
+          ]
+        ]
+      ]
+    ],
+    "2026-02-20": [
+      [
+        [
+          [
+            "Daniele"
+          ]
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          []
+        ]
+      ]
+    ]
+  },
+  "heatThresholds": {
+    "green": 2,
+    "amber": 3
+  },
+  "adminPassword": "admin",
+  "adminIdleMinutes": 10,
+  "lockHour": -1,
+  "lockGraceMinutes": 0,
+  "lockDays": [],
+  "__ts": 1771633897231
+}

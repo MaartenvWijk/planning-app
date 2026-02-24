@@ -1,0 +1,22 @@
+{
+  "weekStartISO": "2026-02-09",
+  "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  "shifts": [
+    { "id": "shift-0800", "label": "08:00", "time": "08:00" },
+    { "id": "shift-1300", "label": "13:00", "time": "13:00" }
+  ],
+  "lockHour": 18,
+  "stations": [
+    { "id": "station-laser", "label": "Laser Etching", "style": "station-purple", "matrixName": "Laser Etching" },
+    { "id": "station-electro", "label": "Electro Etching", "style": "station-grey", "matrixName": "Electro Etching" },
+    { "id": "station-assembly-blue", "label": "Assembly Blue", "style": "station-blue", "matrixName": "Assembly" },
+    { "id": "station-assembly-yellow", "label": "Assembly Yellow", "style": "station-yellow", "matrixName": "Assembly" },
+    { "id": "station-assembly-green", "label": "Assembly Green", "style": "station-green", "matrixName": "Assembly" },
+    { "id": "station-quality", "label": "Quality Check", "style": "station-orange", "matrixName": "Quality Check" }
+  ],
+  "matrixStations": ["Laser Etching", "Electro Etching", "Assembly", "Quality Check"],
+  "people": ["Adam", "Maarten", "DanielP", "Daniele", "Adrian", "Jeffrey", "Nicolas"],
+  "assignments": [],
+  "workLog": [],
+  "weekDrafts": {}
+}

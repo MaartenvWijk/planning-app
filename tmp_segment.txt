@@ -1,0 +1,73 @@
+          <!--<table class="legend">
+            <tr><td class="g">&lt; 1 Week</td></tr>
+            <tr><td class="a">&gt; 1 Week</td></tr>
+            <tr><td class="r">&gt; 2 Weeks</td></tr>
+          </table>-->
+        </div>
+
+        <div class="section-gap"></div>
+
+        <div id="matrixTable"></div>
+      </div>
+
+      <!-- ADMIN TAB -->
+      <div id="tab-admin" class="hidden">
+        <div class="sheet">
+          <div class="box-title">Stations</div>
+          <div class="list" id="stationList" data-station-list></div>
+        </div>
+
+        <div class="admin-grid">
+          <div class="box">
+            <div class="box-title">Shifts</div>
+            <div class="row mb10">
+              <input id="shiftLabel" class="inp w180" placeholder="Shift label e.g. 08:00" />
+              <input id="shiftTime" class="inp w180" placeholder="Time value e.g. 08:00" />
+              <button id="btnAddShift" type="button">Add shift</button>
+            </div>
+            <div class="list" id="shiftList"></div>
+          </div>
+
+          <div class="box">
+            <div class="box-title">Heatmap</div>
+            <div class="row mb10">
+              <label class="muted">Green ≤ days:</label>
+              <input id="heatGreen" type="number" min="0" max="14" step="1" class="inp w70" />
+              <label class="muted">Amber ≤ days:</label>
+              <input id="heatAmber" type="number" min="0" max="30" step="1" class="inp w70" />
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="box-title">Admin</div>
+            <div class="row mb10">
+              <input id="adminNewPassword" class="inp w180" type="password" placeholder="New admin password" />
+              <button id="btnSetAdminPassword" type="button">Update password</button>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="box-title">Data management</div>
+            <div class="row mb10 admin-actions">
+              <div class="stack">
+                <div class="row">
+                  <button id="btnBackupNow" type="button">Backup now</button>
+                  <select id="backupSelect" class="inp w180"></select>
+                  <button id="btnRestoreBackup" type="button">Restore selected</button>
+                </div>
+                <div class="row">
+                  <button id="btnReset" type="button" class="danger">Reset</button>
+                </div>
+              </div>
+            </div>
+            <div class="note">Reset clears everything back to defaults.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js?v=dev-cachebust"></script>
+</body>
+</html>
